@@ -53,18 +53,18 @@ function numberLabel(number) {
   return String(number).padStart(3, "0");
 }
 
-function folderFor(base, group) {
+function folderFor(base, group, entry) {
   if (group === "yokai" && !dexMode) base = base.replace("/yokai", "/yokai_none");
-  if (group === "item" && qty99) base = base.replace(/\/item$/, "/item99");
+  if (group === "item" && qty99 && entry && entry.q99) base = base.replace(/\/item$/, "/item99");
   return base;
 }
 
-function imageUrl(group, filename) {
-  return `${folderFor(folders[imageSet][group], group)}/${encodeURIComponent(filename)}`;
+function imageUrl(group, filename, entry) {
+  return `${folderFor(folders[imageSet][group], group, entry)}/${encodeURIComponent(filename)}`;
 }
 
-function imageUrlSmall(group, filename) {
-  return `${folderFor(smallFolders[imageSet][group], group)}/${encodeURIComponent(filename)}`;
+function imageUrlSmall(group, filename, entry) {
+  return `${folderFor(smallFolders[imageSet][group], group, entry)}/${encodeURIComponent(filename)}`;
 }
 
 function sortNames(a, b) {
@@ -211,7 +211,7 @@ function openQr(entry, group) {
   function showImage(index) {
     currentIndex = index;
     const filename = entry.images[index];
-    const url = imageUrl(group, filename);
+    const url = imageUrl(group, filename, entry);
     const image = new Image(1280, 1280);
     image.alt = `${entry.name}のQRコード`;
     image.src = url;
@@ -294,7 +294,7 @@ function scanCanvas(image) {
 function enterScan() {
   if (!currentEntry) return;
   // 読み取りやすくするモードは LZ10 圧縮版（小さいQR）を使う
-  const url = imageUrlSmall(currentGroup, currentEntry.images[currentIndex]);
+  const url = imageUrlSmall(currentGroup, currentEntry.images[currentIndex], currentEntry);
   scanCode.replaceChildren();
   scanCode.style.backgroundImage = `url("${url}")`;
   const image = new Image();
