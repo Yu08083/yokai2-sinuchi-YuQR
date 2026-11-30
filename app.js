@@ -12,12 +12,14 @@ const smallFolders = {
 };
 let imageSet = "male";
 let dexMode = true;
+let qty99 = false;
 const collator = new Intl.Collator("ja", { numeric: true });
 const pageSize = 30;
 const $ = (selector) => document.querySelector(selector);
 const tabs = [...document.querySelectorAll("[data-tab]")];
 const setButtons = [...document.querySelectorAll("[data-set]")];
 const dexButtons = [...document.querySelectorAll("[data-dex]")];
+const qtyButtons = [...document.querySelectorAll("[data-qty]")];
 const queryInput = $("#query");
 const clearSearch = $("#clear-search");
 const categorySelect = $("#categories");
@@ -51,16 +53,18 @@ function numberLabel(number) {
   return String(number).padStart(3, "0");
 }
 
-function imageUrl(group, filename) {
-  let base = folders[imageSet][group];
+function folderFor(base, group) {
   if (group === "yokai" && !dexMode) base = base.replace("/yokai", "/yokai_none");
-  return `${base}/${encodeURIComponent(filename)}`;
+  if (group === "item" && qty99) base = base.replace(/\/item$/, "/item99");
+  return base;
+}
+
+function imageUrl(group, filename) {
+  return `${folderFor(folders[imageSet][group], group)}/${encodeURIComponent(filename)}`;
 }
 
 function imageUrlSmall(group, filename) {
-  let base = smallFolders[imageSet][group];
-  if (group === "yokai" && !dexMode) base = base.replace("/yokai", "/yokai_none");
-  return `${base}/${encodeURIComponent(filename)}`;
+  return `${folderFor(smallFolders[imageSet][group], group)}/${encodeURIComponent(filename)}`;
 }
 
 function sortNames(a, b) {
@@ -177,6 +181,9 @@ function render() {
   }
   for (const button of dexButtons) {
     button.setAttribute("aria-pressed", String((button.dataset.dex === "on") === dexMode));
+  }
+  for (const button of qtyButtons) {
+    button.setAttribute("aria-pressed", String((button.dataset.qty === "99") === qty99));
   }
   categorySelect.value = category;
 
@@ -359,6 +366,16 @@ for (const button of dexButtons) {
     const value = button.dataset.dex === "on";
     if (value === dexMode) return;
     dexMode = value;
+    render();
+    writeLocation("push");
+    if (dialog.open && currentEntry) openQr(currentEntry, currentGroup);
+  });
+}
+for (const button of qtyButtons) {
+  button.addEventListener("click", () => {
+    const value = button.dataset.qty === "99";
+    if (value === qty99) return;
+    qty99 = value;
     render();
     writeLocation("push");
     if (dialog.open && currentEntry) openQr(currentEntry, currentGroup);

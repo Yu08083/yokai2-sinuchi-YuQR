@@ -13,9 +13,10 @@
 1. トップの「前提条件」を確認する
 2. 右上の「主人公」で **男 / 女** を選ぶ（セーブの性別に合わせる）
 3. 「図鑑」で **登録する / 登録しない** を選ぶ（妖怪タブのみ。登録しない方は図鑑を書かない分、失敗しにくい）
-4. タブ（アイテム / 妖怪 / ボス / DLC）を選ぶ
-5. 名前・図鑑番号で絞り込み、行をクリックしてQRを表示
-6. QRを3DSのカメラで読み取る
+4. 「個数」で **×1 / ×99** を選ぶ（アイテムタブのみ）
+5. タブ（アイテム / 妖怪 / ボス / DLC）を選ぶ
+6. 名前・図鑑番号で絞り込み、行をクリックしてQRを表示
+7. QRを3DSのカメラで読み取る
 
 男セーブと女セーブではヒープの配置が `0x6000` ずれるため、QRは別々です。
 性別を間違えると読み取り後に落ちます。
@@ -37,18 +38,16 @@ index.html        画面
 app.js            一覧・検索・QR表示・読み込みやすくするモード
 catalog.js        収録データ（window.qrCatalog）
 style.css
-tinko/item/       アイテムQR（男セーブ用・可逆WebP）
-tinko/yokai/      妖怪QR（男セーブ用）
-tinko/boss_dex/   ボス図鑑QR（男セーブ用）
-manko/item/       アイテムQR（女セーブ用）
-manko/yokai/      妖怪QR（女セーブ用）
-manko/boss_dex/   ボス図鑑QR（女セーブ用）
-tinko_small/      男セーブ用の小さいQR（読み込みやすくするモードで使用）
-manko_small/      女セーブ用の小さいQR（同上）
-tinko/yokai_none/ 図鑑登録なしの妖怪QR（男）
-manko/yokai_none/ 図鑑登録なしの妖怪QR（女）
-tinko_small/yokai_none/ 図鑑登録なし・小さい妖怪QR（男）
-manko_small/yokai_none/ 図鑑登録なし・小さい妖怪QR（女）
+
+tinko/{item,yokai,boss_dex}/   男セーブ用（通常QR）
+manko/{item,yokai,boss_dex}/   女セーブ用（通常QR）
+tinko_small/、manko_small/      読み込みやすくするモード用（小さいQR）
+
+tinko/item99/、manko/item99/                   アイテム ×99
+tinko_small/item99/、manko_small/item99/       アイテム ×99・小さいQR
+tinko/yokai_none/、manko/yokai_none/           図鑑登録なしの妖怪QR
+tinko_small/yokai_none/、manko_small/yokai_none/  同上・小さいQR
+
 flag_male/        DLCフラグQR（男セーブ用）
 flag_female/      DLCフラグQR（女セーブ用）
 ```
