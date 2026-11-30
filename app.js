@@ -11,11 +11,13 @@ const smallFolders = {
   female: { item: "manko_small/item", yokai: "manko_small/yokai", boss: "manko_small/boss_dex", flag: "flag_female" },
 };
 let imageSet = "male";
+let dexMode = true;
 const collator = new Intl.Collator("ja", { numeric: true });
 const pageSize = 30;
 const $ = (selector) => document.querySelector(selector);
 const tabs = [...document.querySelectorAll("[data-tab]")];
 const setButtons = [...document.querySelectorAll("[data-set]")];
+const dexButtons = [...document.querySelectorAll("[data-dex]")];
 const queryInput = $("#query");
 const clearSearch = $("#clear-search");
 const categorySelect = $("#categories");
@@ -50,11 +52,15 @@ function numberLabel(number) {
 }
 
 function imageUrl(group, filename) {
-  return `${folders[imageSet][group]}/${encodeURIComponent(filename)}`;
+  let base = folders[imageSet][group];
+  if (group === "yokai" && !dexMode) base = base.replace("/yokai", "/yokai_none");
+  return `${base}/${encodeURIComponent(filename)}`;
 }
 
 function imageUrlSmall(group, filename) {
-  return `${smallFolders[imageSet][group]}/${encodeURIComponent(filename)}`;
+  let base = smallFolders[imageSet][group];
+  if (group === "yokai" && !dexMode) base = base.replace("/yokai", "/yokai_none");
+  return `${base}/${encodeURIComponent(filename)}`;
 }
 
 function sortNames(a, b) {
@@ -168,6 +174,9 @@ function render() {
   }
   for (const button of setButtons) {
     button.setAttribute("aria-pressed", String(button.dataset.set === imageSet));
+  }
+  for (const button of dexButtons) {
+    button.setAttribute("aria-pressed", String((button.dataset.dex === "on") === dexMode));
   }
   categorySelect.value = category;
 
@@ -340,6 +349,16 @@ for (const button of setButtons) {
   button.addEventListener("click", () => {
     if (button.dataset.set === imageSet) return;
     imageSet = button.dataset.set;
+    render();
+    writeLocation("push");
+    if (dialog.open && currentEntry) openQr(currentEntry, currentGroup);
+  });
+}
+for (const button of dexButtons) {
+  button.addEventListener("click", () => {
+    const value = button.dataset.dex === "on";
+    if (value === dexMode) return;
+    dexMode = value;
     render();
     writeLocation("push");
     if (dialog.open && currentEntry) openQr(currentEntry, currentGroup);
