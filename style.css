@@ -176,7 +176,7 @@ body:has(.qr-dialog[open]) { overflow: hidden; }
 .variants { display: flex; flex-wrap: wrap; gap: .3rem; margin-right: auto; }
 
 @media (max-width: 36rem) {
-  .switches { width: 100%; margin-left: 0; overflow-x: auto; gap: .35rem; padding-bottom: .15rem; }
+  .switches { width: 100%; margin-left: 0; flex-wrap: wrap; column-gap: .5rem; row-gap: .3rem; }
   .switches .gender { flex: 0 0 auto; }
   .brand { text-wrap: balance; }
   .controls { align-items: stretch; flex-direction: column; gap: .45rem; }
