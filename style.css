@@ -176,6 +176,9 @@ body:has(.qr-dialog[open]) { overflow: hidden; }
 .variants { display: flex; flex-wrap: wrap; gap: .3rem; margin-right: auto; }
 
 @media (max-width: 36rem) {
+  .switches { width: 100%; margin-left: 0; overflow-x: auto; gap: .35rem; padding-bottom: .15rem; }
+  .switches .gender { flex: 0 0 auto; }
+  .brand { text-wrap: balance; }
   .controls { align-items: stretch; flex-direction: column; gap: .45rem; }
   .select-field { flex: 1; }
   .select-field select { width: 100%; }
@@ -231,6 +234,8 @@ body.scanning { overflow: hidden; }
 
 /* 主人公の性別切り替え */
 .gender { display: flex; align-items: center; gap: .25rem; margin-left: auto; }
+.switches { display: flex; align-items: center; gap: .45rem; margin-left: auto; }
+.switches .gender { margin-left: 0; }
 .gender-label { color: var(--muted); font-size: .78rem; margin-right: .15rem; }
 .gender button {
   min-width: 2.2rem;
