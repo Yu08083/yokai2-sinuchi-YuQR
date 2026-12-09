@@ -1,0 +1,592 @@
+{
+ "trophies": [
+  {
+   "no": 1,
+   "hash": "0x6BE22B04",
+   "name": "若手隊員",
+   "rank": 0,
+   "points": 30
+  },
+  {
+   "no": 2,
+   "hash": "0xF2EB7ABE",
+   "name": "ベテラン隊員",
+   "rank": 1,
+   "points": 100
+  },
+  {
+   "no": 3,
+   "hash": "0x85EC4A28",
+   "name": "長老隊員",
+   "rank": 2,
+   "points": 300
+  },
+  {
+   "no": 4,
+   "hash": "0x068690AF",
+   "name": "バスターズよ永遠に",
+   "rank": 1,
+   "points": 0
+  },
+  {
+   "no": 5,
+   "hash": "0x31EE29B6",
+   "name": "妖怪スカウトマン",
+   "rank": 0,
+   "points": 25
+  },
+  {
+   "no": 6,
+   "hash": "0xA8E7780C",
+   "name": "みんなのともだち",
+   "rank": 1,
+   "points": 50
+  },
+  {
+   "no": 7,
+   "hash": "0xDFE0489A",
+   "name": "妖怪みな兄弟",
+   "rank": 2,
+   "points": 0
+  },
+  {
+   "no": 8,
+   "hash": "0x7E6400A4",
+   "name": "なかよし軍団",
+   "rank": 1,
+   "points": 30
+  },
+  {
+   "no": 9,
+   "hash": "0xAE5458C0",
+   "name": "サウンドマスター",
+   "rank": 0,
+   "points": 0
+  },
+  {
+   "no": 10,
+   "hash": "0xE6A77114",
+   "name": "妖チューバー",
+   "rank": 0,
+   "points": 0
+  },
+  {
+   "no": 11,
+   "hash": "0xAB4D8B94",
+   "name": "魂マイスター",
+   "rank": 0,
+   "points": 10
+  },
+  {
+   "no": 12,
+   "hash": "0x9D2D22CF",
+   "name": "妖怪トレーダー",
+   "rank": 0,
+   "points": 10
+  },
+  {
+   "no": 13,
+   "hash": "0x13C18624",
+   "name": "さすらいの戦士",
+   "rank": 0,
+   "points": 100
+  },
+  {
+   "no": 14,
+   "hash": "0x179E4FED",
+   "name": "地下の不敗神話",
+   "rank": 1,
+   "points": 100
+  },
+  {
+   "no": 15,
+   "hash": "0x6B98F419",
+   "name": "おちこぼれの逆襲",
+   "rank": 0,
+   "points": 0
+  },
+  {
+   "no": 16,
+   "hash": "0x19BBE609",
+   "name": "完全勝利",
+   "rank": 1,
+   "points": 0
+  },
+  {
+   "no": 17,
+   "hash": "0xC7E0136A",
+   "name": "ビートキャンプ",
+   "rank": 0,
+   "points": 0
+  },
+  {
+   "no": 18,
+   "hash": "0x6E57834E",
+   "name": "赤猫の友",
+   "rank": 0,
+   "points": 30
+  },
+  {
+   "no": 19,
+   "hash": "0xF75ED2F4",
+   "name": "赤猫の同志",
+   "rank": 1,
+   "points": 100
+  },
+  {
+   "no": 20,
+   "hash": "0x8059E262",
+   "name": "赤猫の運命共同体",
+   "rank": 2,
+   "points": 500
+  },
+  {
+   "no": 21,
+   "hash": "0x482881A5",
+   "name": "白犬の仲間",
+   "rank": 0,
+   "points": 30
+  },
+  {
+   "no": 22,
+   "hash": "0xD121D01F",
+   "name": "白犬の戦友",
+   "rank": 1,
+   "points": 100
+  },
+  {
+   "no": 23,
+   "hash": "0xA626E089",
+   "name": "白犬の義兄弟",
+   "rank": 2,
+   "points": 500
+  },
+  {
+   "no": 24,
+   "hash": "0x357B9F70",
+   "name": "百戦錬磨",
+   "rank": 0,
+   "points": 100
+  },
+  {
+   "no": 25,
+   "hash": "0xAC72CECA",
+   "name": "一騎当千",
+   "rank": 1,
+   "points": 1000
+  },
+  {
+   "no": 26,
+   "hash": "0xDB75FE5C",
+   "name": "千軍万馬",
+   "rank": 2,
+   "points": 10000
+  },
+  {
+   "no": 27,
+   "hash": "0x64CED34D",
+   "name": "エリートバスターズ",
+   "rank": 0,
+   "points": 40
+  },
+  {
+   "no": 28,
+   "hash": "0xFDC782F7",
+   "name": "スペシャルバスターズ",
+   "rank": 1,
+   "points": 75
+  },
+  {
+   "no": 29,
+   "hash": "0x8AC0B261",
+   "name": "レジェンドバスターズ",
+   "rank": 2,
+   "points": 0
+  },
+  {
+   "no": 30,
+   "hash": "0x96E749A3",
+   "name": "平和の使者",
+   "rank": 0,
+   "points": 50
+  },
+  {
+   "no": 31,
+   "hash": "0x38A8F17C",
+   "name": "みんなの女神",
+   "rank": 0,
+   "points": 50
+  },
+  {
+   "no": 32,
+   "hash": "0xA81D6718",
+   "name": "コマの達人",
+   "rank": 0,
+   "points": 30
+  },
+  {
+   "no": 33,
+   "hash": "0x274786B7",
+   "name": "グレートパワー",
+   "rank": 0,
+   "points": 100
+  },
+  {
+   "no": 34,
+   "hash": "0xCCEE82BF",
+   "name": "９９９９枚瓦割り",
+   "rank": 0,
+   "points": 9999
+  },
+  {
+   "no": 35,
+   "hash": "0x5CC15984",
+   "name": "チョコボーマニア",
+   "rank": 0,
+   "points": 10
+  },
+  {
+   "no": 36,
+   "hash": "0x1317404D",
+   "name": "ボスマスター",
+   "rank": 0,
+   "points": 0
+  },
+  {
+   "no": 37,
+   "hash": "0x8A1E11F7",
+   "name": "超・ボスマスター",
+   "rank": 1,
+   "points": 0
+  },
+  {
+   "no": 38,
+   "hash": "0xFD192161",
+   "name": "極・ボスマスター",
+   "rank": 2,
+   "points": 0
+  },
+  {
+   "no": 39,
+   "hash": "0xD1C0DD70",
+   "name": "お風呂場やぶり",
+   "rank": 1,
+   "points": 1057511250
+  },
+  {
+   "no": 40,
+   "hash": "0x48C98CCA",
+   "name": "黒豚ランチ",
+   "rank": 1,
+   "points": 2276732983
+  },
+  {
+   "no": 41,
+   "hash": "0x3FCEBC5C",
+   "name": "ガシャ荒らし",
+   "rank": 1,
+   "points": 4099179767
+  },
+  {
+   "no": 42,
+   "hash": "0xA1AA29FF",
+   "name": "黄金ハンター",
+   "rank": 1,
+   "points": 1290331026
+  },
+  {
+   "no": 43,
+   "hash": "0xD6AD1969",
+   "name": "ギヤマンマニア",
+   "rank": 1,
+   "points": 1583172732
+  },
+  {
+   "no": 44,
+   "hash": "0x4FA448D3",
+   "name": "爆釣り野郎",
+   "rank": 1,
+   "points": 2024287618
+  },
+  {
+   "no": 45,
+   "hash": "0x38A37845",
+   "name": "沈没・三途丸",
+   "rank": 1,
+   "points": 3222555367
+  },
+  {
+   "no": 46,
+   "hash": "0xA81C65D4",
+   "name": "ノヅチ斬り",
+   "rank": 1,
+   "points": 40402658
+  },
+  {
+   "no": 47,
+   "hash": "0xDF1B5542",
+   "name": "大山椒狩り",
+   "rank": 1,
+   "points": 3134462343
+  },
+  {
+   "no": 48,
+   "hash": "0xBFDCDCA7",
+   "name": "赤鬼の天敵",
+   "rank": 1,
+   "points": 3397972370
+  },
+  {
+   "no": 49,
+   "hash": "0xC8DBEC31",
+   "name": "青鬼の宿敵",
+   "rank": 1,
+   "points": 2368244546
+  },
+  {
+   "no": 50,
+   "hash": "0x51D2BD8B",
+   "name": "黒鬼ごろし",
+   "rank": 1,
+   "points": 2957550322
+  },
+  {
+   "no": 51,
+   "hash": "0x26D58D1D",
+   "name": "鬼食イーター",
+   "rank": 1,
+   "points": 3941460122
+  },
+  {
+   "no": 52,
+   "hash": "0xB8B118BE",
+   "name": "いのちとりの命取り",
+   "rank": 1,
+   "points": 1381076991
+  },
+  {
+   "no": 53,
+   "hash": "0xCFB62828",
+   "name": "ババア好き",
+   "rank": 1,
+   "points": 571303914
+  },
+  {
+   "no": 54,
+   "hash": "0x56BF7992",
+   "name": "レッドつぶし",
+   "rank": 1,
+   "points": 2935082655
+  },
+  {
+   "no": 55,
+   "hash": "0x21B84904",
+   "name": "マイティーキラー",
+   "rank": 1,
+   "points": 3914445903
+  },
+  {
+   "no": 56,
+   "hash": "0xB1075495",
+   "name": "お釜ブレイカー",
+   "rank": 1,
+   "points": 1182030055
+  },
+  {
+   "no": 57,
+   "hash": "0xC6006403",
+   "name": "プリズン送り",
+   "rank": 1,
+   "points": 527257178
+  },
+  {
+   "no": 58,
+   "hash": "0x94F18F64",
+   "name": "マシュマロパーティー",
+   "rank": 1,
+   "points": 2418916346
+  },
+  {
+   "no": 59,
+   "hash": "0xE3F6BFF2",
+   "name": "時をかけるバスターズ",
+   "rank": 1,
+   "points": 3019177511
+  },
+  {
+   "no": 60,
+   "hash": "0x7AFFEE48",
+   "name": "イカ焼きボンバー",
+   "rank": 1,
+   "points": 30679607
+  },
+  {
+   "no": 61,
+   "hash": "0x0DF8DEDE",
+   "name": "千両役者",
+   "rank": 1,
+   "points": 748771662
+  },
+  {
+   "no": 62,
+   "hash": "0x939C4B7D",
+   "name": "ロボニャン解体師",
+   "rank": 1,
+   "points": 1705844026
+  },
+  {
+   "no": 63,
+   "hash": "0xE49B7BEB",
+   "name": "運命のあやとり",
+   "rank": 1,
+   "points": 1534158943
+  },
+  {
+   "no": 64,
+   "hash": "0x7D922A51",
+   "name": "ハイパークリエイター",
+   "rank": 1,
+   "points": 2475812655
+  },
+  {
+   "no": 65,
+   "hash": "0x0A951AC7",
+   "name": "赤を制せし者",
+   "rank": 1,
+   "points": 368178479
+  },
+  {
+   "no": 66,
+   "hash": "0x9A2A0756",
+   "name": "白を制せし者",
+   "rank": 1,
+   "points": 2907542090
+  },
+  {
+   "no": 67,
+   "hash": "0x2E8A99A2",
+   "name": "黒鬼チャレンジャー",
+   "rank": 2,
+   "points": 2111716991
+  },
+  {
+   "no": 68,
+   "hash": "0xB783C818",
+   "name": "ババアチャレンジャー",
+   "rank": 2,
+   "points": 4019977063
+  },
+  {
+   "no": 69,
+   "hash": "0xC084F88E",
+   "name": "レッドチャレンジャー",
+   "rank": 2,
+   "points": 1667715602
+  },
+  {
+   "no": 70,
+   "hash": "0x5EE06D2D",
+   "name": "ドッグチャレンジャー",
+   "rank": 2,
+   "points": 617031874
+  },
+  {
+   "no": 71,
+   "hash": "0x29E75DBB",
+   "name": "お釜チャレンジャー",
+   "rank": 2,
+   "points": 2346894442
+  },
+  {
+   "no": 72,
+   "hash": "0xB0EE0C01",
+   "name": "脱獄チャレンジャー",
+   "rank": 2,
+   "points": 3539718871
+  },
+  {
+   "no": 73,
+   "hash": "0xC7E93C97",
+   "name": "運命チャレンジャー",
+   "rank": 2,
+   "points": 2531783890
+  },
+  {
+   "no": 74,
+   "hash": "0x57562106",
+   "name": "日ノ神チャレンジャー",
+   "rank": 2,
+   "points": 1577548706
+  },
+  {
+   "no": 75,
+   "hash": "0x4184DD39",
+   "name": "ともだち月兎",
+   "rank": 1,
+   "points": 0
+  },
+  {
+   "no": 77,
+   "hash": "0xED2D37C0",
+   "name": "ムーンウォーカー",
+   "rank": 1,
+   "points": 1489843338
+  },
+  {
+   "no": 78,
+   "hash": "0x8DEABE25",
+   "name": "地獄の革命家",
+   "rank": 1,
+   "points": 3667764059
+  },
+  {
+   "no": 79,
+   "hash": "0xFAED8EB3",
+   "name": "覚醒ストッパー",
+   "rank": 1,
+   "points": 724402250
+  },
+  {
+   "no": 80,
+   "hash": "0x63E4DF09",
+   "name": "ロボデストロイヤー",
+   "rank": 1,
+   "points": 3708910175
+  },
+  {
+   "no": 81,
+   "hash": "0x14E3EF9F",
+   "name": "まねキング",
+   "rank": 1,
+   "points": 121920193
+  },
+  {
+   "no": 82,
+   "hash": "0x8A877A3C",
+   "name": "金獅子獲り",
+   "rank": 1,
+   "points": 3220716964
+  },
+  {
+   "no": 83,
+   "hash": "0xFD804AAA",
+   "name": "真のもののふ",
+   "rank": 1,
+   "points": 3892153067
+  },
+  {
+   "no": 84,
+   "hash": "0x54339046",
+   "name": "スーパーアスリート",
+   "rank": 2,
+   "points": 0
+  },
+  {
+   "no": 85,
+   "hash": "0x5CBA86E4",
+   "name": "月の真実を知る者",
+   "rank": 0,
+   "points": 4205912990
+  }
+ ]
+}

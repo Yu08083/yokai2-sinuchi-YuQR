@@ -1,0 +1,380 @@
+{
+ "legends": [
+  {
+   "name": "ブシニャン",
+   "dex": 383,
+   "index": 0,
+   "needed": [
+    {
+     "name": "ワンダーニャン",
+     "dex": 170,
+     "param": "0x4467E328"
+    },
+    {
+     "name": "ワルニャン",
+     "dex": 167,
+     "param": "0x86CDD574"
+    },
+    {
+     "name": "トゲニャン",
+     "dex": 166,
+     "param": "0x1B1AEDCD"
+    },
+    {
+     "name": "ジバニャン",
+     "dex": 153,
+     "param": "0xA3A68AA8"
+    },
+    {
+     "name": "ルビーニャン",
+     "dex": 163,
+     "param": "0x07E94E3C"
+    },
+    {
+     "name": "ロボニャン",
+     "dex": 131,
+     "param": "0x3E71B211"
+    },
+    {
+     "name": "メロンニャン",
+     "dex": 160,
+     "param": "0xA37088F1"
+    },
+    {
+     "name": "スイカニャン",
+     "dex": 159,
+     "param": "0xDE077CB4"
+    }
+   ]
+  },
+  {
+   "name": "しゅらコマ",
+   "dex": 384,
+   "index": 1,
+   "needed": [
+    {
+     "name": "ガリ王子",
+     "dex": 149,
+     "param": "0x5CBA971D"
+    },
+    {
+     "name": "メラメライオン",
+     "dex": 28,
+     "param": "0xEE9A4B0D"
+    },
+    {
+     "name": "あつガルル",
+     "dex": 150,
+     "param": "0x45A1A65C"
+    },
+    {
+     "name": "とらじろう",
+     "dex": 183,
+     "param": "0x7C395A71"
+    },
+    {
+     "name": "万尾獅子",
+     "dex": 10,
+     "param": "0xB25B193D"
+    },
+    {
+     "name": "ズキュキュン太",
+     "dex": 193,
+     "param": "0x56044E9F"
+    },
+    {
+     "name": "ししコマ",
+     "dex": 180,
+     "param": "0x4E0F38F3"
+    },
+    {
+     "name": "三途の犬",
+     "dex": 312,
+     "param": "0x6A742002"
+    }
+   ]
+  },
+  {
+   "name": "山吹鬼",
+   "dex": 385,
+   "index": 2,
+   "needed": [
+    {
+     "name": "オオクワノ神",
+     "dex": 45,
+     "param": "0xD2EA2590"
+    },
+    {
+     "name": "犬神",
+     "dex": 91,
+     "param": "0x10961195"
+    },
+    {
+     "name": "オオツノノ神",
+     "dex": 130,
+     "param": "0x08BF050E"
+    },
+    {
+     "name": "百鬼姫",
+     "dex": 198,
+     "param": "0x8D41292C"
+    },
+    {
+     "name": "心オバア",
+     "dex": 242,
+     "param": "0xE824B7D3"
+    },
+    {
+     "name": "ふじみ御前",
+     "dex": 333,
+     "param": "0xC7F1318D"
+    },
+    {
+     "name": "虫歯伯爵",
+     "dex": 288,
+     "param": "0x23C8C136"
+    },
+    {
+     "name": "影オロチ",
+     "dex": 382,
+     "param": "0x9CBCBAB9"
+    }
+   ]
+  },
+  {
+   "name": "ネタバレリーナ",
+   "dex": 386,
+   "index": 3,
+   "needed": [
+    {
+     "name": "ブリー隊長",
+     "dex": 27,
+     "param": "0xC5CFEDC2"
+    },
+    {
+     "name": "フユニャン",
+     "dex": 39,
+     "param": "0x25109AF1"
+    },
+    {
+     "name": "でんじん",
+     "dex": 74,
+     "param": "0xC687D1B9"
+    },
+    {
+     "name": "鬼食い",
+     "dex": 46,
+     "param": "0x1852D1B6"
+    },
+    {
+     "name": "つられたろう丸",
+     "dex": 377,
+     "param": "0xCCEF0A62"
+    },
+    {
+     "name": "ミツマタノヅチ",
+     "dex": 277,
+     "param": "0x8F7FF563"
+    },
+    {
+     "name": "どんどろ",
+     "dex": 293,
+     "param": "0x268EA4D3"
+    },
+    {
+     "name": "いのちとり",
+     "dex": 47,
+     "param": "0x0149E0F7"
+    }
+   ]
+  },
+  {
+   "name": "花さか爺",
+   "dex": 387,
+   "index": 4,
+   "needed": [
+    {
+     "name": "ひとまか仙人",
+     "dex": 271,
+     "param": "0x6FA08250"
+    },
+    {
+     "name": "おもいだ神",
+     "dex": 357,
+     "param": "0xC199CF0A"
+    },
+    {
+     "name": "絶オジイ",
+     "dex": 240,
+     "param": "0x5098D0B6"
+    },
+    {
+     "name": "こめ爺",
+     "dex": 210,
+     "param": "0xCAC3310B"
+    },
+    {
+     "name": "ふくろじじい",
+     "dex": 236,
+     "param": "0x177C6F88"
+    },
+    {
+     "name": "ヤミまろ",
+     "dex": 292,
+     "param": "0x63A0A70C"
+    },
+    {
+     "name": "もうせん和尚",
+     "dex": 55,
+     "param": "0x57366B45"
+    },
+    {
+     "name": "ゾロ目大明神",
+     "dex": 238,
+     "param": "0x60CAF980"
+    }
+   ]
+  },
+  {
+   "name": "うんちく魔",
+   "dex": 388,
+   "index": 5,
+   "needed": [
+    {
+     "name": "へこ鬼神",
+     "dex": 325,
+     "param": "0x5A260934"
+    },
+    {
+     "name": "あせっか鬼",
+     "dex": 121,
+     "param": "0xAA506F51"
+    },
+    {
+     "name": "ドンヨリーヌ",
+     "dex": 317,
+     "param": "0xFF67D898"
+    },
+    {
+     "name": "ナガバナナ",
+     "dex": 375,
+     "param": "0x1EA8E886"
+    },
+    {
+     "name": "ジャネガブーン",
+     "dex": 255,
+     "param": "0xC6E176A0"
+    },
+    {
+     "name": "ウィスベェ",
+     "dex": 347,
+     "param": "0xBCBC282B"
+    },
+    {
+     "name": "ハナホ人",
+     "dex": 60,
+     "param": "0x56D24CC6"
+    },
+    {
+     "name": "こんがらギャル",
+     "dex": 345,
+     "param": "0xD32C60E4"
+    }
+   ]
+  },
+  {
+   "name": "イケメン犬",
+   "dex": 389,
+   "index": 6,
+   "needed": [
+    {
+     "name": "ヒライ神",
+     "dex": 120,
+     "param": "0x47F9DD0A"
+    },
+    {
+     "name": "さきがけの助",
+     "dex": 3,
+     "param": "0x725D3499"
+    },
+    {
+     "name": "アニ鬼",
+     "dex": 107,
+     "param": "0xFE69CDA0"
+    },
+    {
+     "name": "お金ナイダー",
+     "dex": 221,
+     "param": "0xB21FDCD3"
+    },
+    {
+     "name": "肉くいおとこ",
+     "dex": 253,
+     "param": "0xDA2EE5B3"
+    },
+    {
+     "name": "モテマクール",
+     "dex": 67,
+     "param": "0x34ED0964"
+    },
+    {
+     "name": "アカマル",
+     "dex": 172,
+     "param": "0x246A9C1A"
+    },
+    {
+     "name": "晴れ男",
+     "dex": 231,
+     "param": "0xDDA23CB7"
+    }
+   ]
+  },
+  {
+   "name": "やまタン",
+   "dex": 390,
+   "index": 7,
+   "needed": [
+    {
+     "name": "ヒカリオロチ",
+     "dex": 48,
+     "param": "0xB791E97A"
+    },
+    {
+     "name": "風魔猿",
+     "dex": 93,
+     "param": "0x8495AE22"
+    },
+    {
+     "name": "大やもり",
+     "dex": 137,
+     "param": "0xF4EB24C0"
+    },
+    {
+     "name": "ふぶき姫",
+     "dex": 197,
+     "param": "0x945A186D"
+    },
+    {
+     "name": "イッカク",
+     "dex": 244,
+     "param": "0x53D0ECCD"
+    },
+    {
+     "name": "きらめ鬼",
+     "dex": 290,
+     "param": "0x7B89B397"
+    },
+    {
+     "name": "女郎蜘蛛",
+     "dex": 338,
+     "param": "0xBA49DB47"
+    },
+    {
+     "name": "イザナミ",
+     "dex": 366,
+     "param": "0x728B36C0"
+    }
+   ]
+  }
+ ]
+}
